@@ -33,9 +33,9 @@ Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Anshul-data001&show_icons=true&theme=tokyonight">
+<img src="https://github-readme-stats.vercel.app/api?username=AnshulDS&show_icons=true&theme=tokyonight">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshul-data001&layout=compact&theme=tokyonight">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnshulDS&layout=compact&theme=tokyonight">
 
 </p>
 
@@ -45,7 +45,7 @@ Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Anshul-data001&theme=tokyonight">
+<img src="https://streak-stats.demolab.com?user=AnshulDS&theme=tokyonight">
 
 </p>
 
@@ -75,7 +75,7 @@ Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn
 
 <p align="center">
 
-<a href="https://github.com/Anshul-data001">
+<a href="https://github.com/AnshulDS">
 <img src="https://img.shields.io/badge/GitHub-black?logo=github">
 </a>
 
