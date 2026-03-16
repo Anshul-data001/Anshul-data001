@@ -71,7 +71,7 @@ Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn
 
 ## 🌐 Connect With Me
 
-📧 Email: **[anshuljaat471@gmail.com](mailto:anshuljaat471@gmail.com)**
+📧 Email: **[anshulchoudharyds@gmail.com](mailto:anshulchoudharyds@gmail.com)**
 
 <p align="center">
 
